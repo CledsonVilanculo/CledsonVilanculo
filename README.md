@@ -6,7 +6,7 @@ Para além de programar ele também cria apresentações (slides) PowerPoint e e
 ### Meus projetos
 
 - [PintoShop](https://pintoshop.app) - Site de compra e vendas online em Moçambique
-- [YourFy](https://yourfy.onrender.com) - Uma alternativa gratuíta e sem anúncios do Spotify
+- [YourFy](https://yourfy.onrender.com) - Site para ouvir e descarregar música sem anúncios
 - [SpringFile](https://springfile.vercel.app) - Programa de código aberto para partilha de ficheiros localmente usando Wi-Fi
 - [Outros...](https://github.com/CledsonVilanculo?tab=repositories)
 
@@ -27,7 +27,7 @@ In addition to programming, he also creates PowerPoint presentations (slides) an
 ### My Projects
 
 - [PintoShop](https://pintoshop.app) - Online buying and selling site in Mozambique
-- [YourFy](https://yourfy.onrender.com) - An ad-free and free alternative to Spotify
+- [YourFy](https://yourfy.onrender.com) - Site for listening to and downloading music without ads
 - [SpringFile](https://springfile.vercel.app) - Open-source program for sharing files locally using Wi-Fi
 - [Other...](https://github.com/CledsonVilanculo?tab=repositories)
 
