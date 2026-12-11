@@ -2,7 +2,7 @@
 
 # 👋 Olá, eu sou o Cledson Vilanculo
 
-### 💻 Programador Java & Front-end · 🎨 Web Designer · 📊 Criador de Apresentações
+### 💻 Programador Java & Front-end
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
@@ -17,11 +17,11 @@
 
 ## 🧑‍💻 Sobre mim
 
-🎓 Atualmente no **2.º ano** do curso de **Tecnologias de Informação** na [Universidade Católica de Moçambique](https://ucm.ac.mz) 🇲🇿
+🎓 Atualmente no **2.º ano** do curso de **Tecnologias de Informação** na [Universidade Católica de Moçambique](https://ucm.ac.mz)
 
-🚀 Sou um jovem **programador Java** e **web front-end**, além de **web designer**, apaixonado por tecnologia.
+🚀 Sou um jovem **programador Java** e **web front-end**, apaixonado por tecnologia.
 
-🎨 Para além de programar, também crio **apresentações (slides) em PowerPoint** e **edito fotos**.
+♟️ Nos tempos livres, o meu passatempo favorito é jogar **xadrez**.
 
 ---
 
